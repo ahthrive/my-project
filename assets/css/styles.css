@@ -7,8 +7,8 @@
   /*===== Colores =====*/
   /*Purple 260 - Red 355 - Blue 224 - Pink 340*/
   /* HSL color mode */
-  --hue-color: 224;
-  --first-color: hsl(var(--hue-color), 89%, 60%);
+--hue-color: 0;
+--first-color: hsl(var(--hue-color), 99%, 51%);
   --second-color: hsl(var(--hue-color), 56%, 12%);
   /*===== Fuente y tipografia =====*/
   --body-font: "Poppins", sans-serif;
@@ -211,7 +211,7 @@ img {
   position: absolute;
   right: 0;
   bottom: 0;
-  width: 260px;
+  width: 500px;
 }
 .home__blob {
   fill: var(--first-color);
@@ -219,7 +219,6 @@ img {
 .home__blob-img {
   width: 360px;
 }
-
 /*BUTTONS*/
 .button {
   display: inline-block;
